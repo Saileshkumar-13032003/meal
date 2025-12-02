@@ -1,0 +1,92 @@
+/* Input Error Highlight */
+.error {
+  border: 2px solid red !important;
+  background-color: #ffe6e6;
+  transition: 0.3s;
+}
+
+/* Toast Notification */
+.toast {
+  position: fixed;
+  top: -50px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #333;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 6px;
+  opacity: 0;
+  transition: 0.4s ease;
+  font-size: 15px;
+  z-index: 9999;
+}
+
+.toast-success {
+  background: green;
+}
+.toast-error {
+  background: red;
+}
+
+.toast.show {
+  top: 20px;
+  opacity: 1;
+}
+
+/* Button click animation */
+#Btn.btn-click {
+  transform: scale(0.95);
+  transition: 0.2s;
+}
+/* Meal Page Title */
+.meal-title {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+/* Calorie Box */
+.calorie-box {
+  text-align: center;
+  margin: 15px auto;
+  padding: 12px 20px;
+  width: fit-content;
+  background: #ffeaa7;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Meal Card Container */
+.meal-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+/* Cards */
+.meal-card {
+  width: 280px;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 10px;
+  transition: 0.3s;
+}
+
+.meal-card:hover {
+  transform: scale(1.05);
+  box-shadow: rgba(0, 0, 0, 0.25) 0px 5px 20px;
+}
+
+.meal-card h2 {
+  margin-bottom: 10px;
+}
+
+.meal-card p {
+  font-size: 18px;
+  color: #444;
+}

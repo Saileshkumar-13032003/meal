@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meal Generator</title>
+
+    <link rel="stylesheet" href="task1.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="logo">
+        <img src="Logo.jpg" alt="Yummy" />
+      </div>
+
+      <div class="link">
+        <a href="/" id="home">Home</a>
+        <a href="./about1.html" id="about">About</a>
+        <a href="./contact1.html" id="contact">Contact</a>
+      </div>
+    </div>
+
+    <br />
+
+    <div class="container1">
+      <div class="height">
+        <label for="height">Enter Height (in cm)</label><br /><br />
+        <input id="height" type="number" placeholder="Enter Height" />
+      </div>
+
+      <div class="weight">
+        <label for="weight">Enter Weight (in kg)</label><br /><br />
+        <input id="weight" type="number" placeholder="Enter Weight" />
+      </div>
+
+      <div class="age">
+        <label for="age">Enter Age</label><br /><br />
+        <input id="age" type="number" placeholder="Enter Age" />
+      </div>
+    </div>
+
+    <br />
+
+    <div class="container2">
+      <div class="gender">
+        <label for="gender">Choose Gender</label><br /><br />
+        <select id="gender">
+          <option value="Male" selected>Male</option>
+          <option value="Female">Female</option>
+        </select>
+      </div>
+
+      <div class="activity">
+        <label for="activity">Choose Activity Level</label><br /><br />
+        <select id="activity">
+          <option value="Light">Light</option>
+          <option value="Moderate">Moderate</option>
+          <option value="Active">Active</option>
+        </select>
+      </div>
+    </div>
+
+    <br />
+
+    <div class="btn-container">
+      <button class="generate-btn">Generate Meals</button>
+    </div>
+
+    <hr />
+
+    <section id="results"></section>
+
+    <div id="mealResults" class="meal-container" style="display: none">
+      <h2>Your Meal Plan</h2>
+
+      <div class="meal-cards">
+        <div class="meal-card">
+          <h3>Breakfast</h3>
+          <p id="breakfastText"></p>
+        </div>
+
+        <div class="meal-card">
+          <h3>Lunch</h3>
+          <p id="lunchText"></p>
+        </div>
+
+        <div class="meal-card">
+          <h3>Dinner</h3>
+          <p id="dinnerText"></p>
+        </div>
+      </div>
+    </div>
+
+    <footer class="foot">
+      © 2023 All Rights Reserved.
+
+      <i class="fa-brands fa-facebook"></i>
+      <i class="fa-brands fa-twitter"></i>
+      <i class="fa-brands fa-instagram"></i>
+      <i class="fa-brands fa-youtube"></i>
+    </footer>
+
+    <script src="main1.js"></script>
+  </body>
+</html>
